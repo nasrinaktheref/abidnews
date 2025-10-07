@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>টাইফয়েড টিকাদান ক্যাম্পেইন – ২০২৫</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #1e40af;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #2563eb;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+        
+        .header h2 {
+            font-size: 20px;
+            color: #2563eb;
+        }
+        
+        .hero {
+            background: linear-gradient(to right, #2563eb, #0ea5e9);
+            color: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        
+        .register-btn {
+            display: inline-block;
+            background: #16a34a;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            flex: 1;
+            min-width: 200px;
+            background: #dbeafe;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1e40af;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .section {
+            margin: 30px 0;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 8px;
+        }
+        
+        .section h3 {
+            color: #1e40af;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        
+        .process-steps {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .step {
+            flex: 1;
+            min-width: 250px;
+            padding-left: 20px;
+            border-left: 3px solid #2563eb;
+        }
+        
+        .step h4 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #1e40af;
+        }
+        
+        .importance-box {
+            background: #fee2e2;
+            padding: 20px;
+            border-left: 3px solid #ef4444;
+            margin: 20px 0;
+        }
+        
+        .importance-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .importance-list li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .importance-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #16a34a;
+            font-weight: bold;
+        }
+        
+        .community-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .community-card {
+            flex: 1;
+            min-width: 250px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        
+        .education-card {
+            background: #dbeafe;
+        }
+        
+        .local-card {
+            background: #dcfce7;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .contact-item {
+            flex: 1;
+            min-width: 200px;
+            background: #dbeafe;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #2563eb;
+            color: #1e40af;
+        }
+        
+        @media (max-width: 768px) {
+            .stats, .process-steps, .community-grid, .contact-info {
+                flex-direction: column;
+            }
+            
+            .stat-card, .step, .community-card, .contact-item {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>টাইফয়েড টিকাদান ক্যাম্পেইন – ২০২৫</h1>
+            <h2>বাংলাদেশের শিশুদের জন্য একটি নতুন দিগন্ত</h2>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero">
+            <h2>আপনার শিশুকে টাইফয়েড থেকে সুরক্ষিত রাখুন</h2>
+            <p>একটি ডোজ TCV ভ্যাকসিন দিয়ে ৪-৫ বছর পর্যন্ত সুরক্ষা নিশ্চিত করুন</p>
+            <div style="background: white; color: #1e40af; padding: 20px; border-radius: 8px; display: inline-block;">
+                <h3 style="margin: 0 0 10px 0;">📅 ১২ অক্টোবর, ২০২৫</h3>
+                <a href="https://vaxepi.gov.bd" class="register-btn">এখনই নিবন্ধন করুন →</a>
+                <p style="margin-top: 10px; font-size: 14px;">vaxepi.gov.bd ওয়েবসাইটে ভিজিট করুন</p>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="section">
+            <h3>ক্যাম্পেইনের পরিসংখ্যান</h3>
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-value">৪.৯ কোটি</div>
+                    <div class="stat-label">লক্ষ্যমাত্রা</div>
+                    <p>শিশু (৯ মাস - ১৫ বছর)</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">৯০ লাখ+</div>
+                    <div class="stat-label">ইতিমধ্যে নিবন্ধিত</div>
+                    <p>শিশু</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">১২ অক্টোবর, ২০২৫</div>
+                    <div class="stat-label">ক্যাম্পেইন তারিখ</div>
+                    <p>জাতীয় পর্যায়ে শুরু</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">৪-৫ বছর</div>
+                    <div class="stat-label">সুরক্ষা সময়কাল</div>
+                    <p>একটি ডোজে</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Overview -->
+        <div class="section">
+            <h3>টাইফয়েড টিকাদান ক্যাম্পেইন – ২০২৫</h3>
+            <p>বাংলাদেশে টাইফয়েড একটি মারাত্মক সংক্রামক রোগ, যা মূলত দূষিত পানি ও খাদ্যের মাধ্যমে ছড়ায়। বিশেষ করে শিশুদের মধ্যে এই রোগের প্রাদুর্ভাব বেশি দেখা যায়। বিশ্ব স্বাস্থ্য সংস্থা (WHO) ২০১৮ সালে টাইফয়েড কনজুগেট ভ্যাকসিন (TCV) ব্যবহারের সুপারিশ করে, যা ৬ মাস বয়সের শিশুদের জন্য নিরাপদ ও কার্যকর।</p>
+            <p style="margin-top: 15px;">২০২৫ সালের ১২ অক্টোবর, বাংলাদেশ সরকার প্রথমবারের মতো জাতীয় পর্যায়ে টাইফয়েড টিকাদান ক্যাম্পেইন শুরু করতে যাচ্ছে। এই ক্যাম্পেইনের লক্ষ্য হলো ৯ মাস থেকে ১৫ বছর বয়সী প্রায় ৪.৯ কোটি শিশুকে একটি ডোজ TCV প্রদান করা।</p>
+        </div>
+
+        <!-- Campaign Process -->
+        <div class="section">
+            <h3>ক্যাম্পেইন কার্যক্রম</h3>
+            <div class="process-steps">
+                <div class="step">
+                    <h4>1️⃣ নিবন্ধন</h4>
+                    <p>vaxepi.gov.bd ওয়েবসাইটে আপনার শিশুর জন্ম নিবন্ধন নম্বর ব্যবহার করে নিবন্ধন করুন।</p>
+                    <p style="font-size: 14px; color: #64748b; margin-top: 5px;">নিবন্ধন সম্পন্ন হলে একটি ডিজিটাল টিকা কার্ড প্রদান করা হবে।</p>
+                </div>
+                <div class="step">
+                    <h4>2️⃣ টিকা প্রদান</h4>
+                    <p>প্রথমে শিক্ষাপ্রতিষ্ঠানে, পরে স্থায়ী ও অস্থায়ী টিকা কেন্দ্রগুলোতে টিকা প্রদান কার্যক্রম চলবে।</p>
+                    <p style="font-size: 14px; color: #64748b; margin-top: 5px;">টিকা গ্রহণের সময় ডিজিটাল টিকা কার্ড প্রয়োজন হবে।</p>
+                </div>
+                <div class="step">
+                    <h4>3️⃣ সতর্কতা</h4>
+                    <p>জ্বর বা অসুস্থতা থাকলে শিশুকে টিকা দেওয়া হবে না।</p>
+                    <p style="font-size: 14px; color: #64748b; margin-top: 5px;">সুস্থ হওয়ার পর টিকা গ্রহণ করতে হবে।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Importance -->
+        <div class="section">
+            <h3>উদ্দেশ্য ও গুরুত্ব</h3>
+            <div class="importance-box">
+                <h4 style="color: #b91c1c; margin: 0 0 15px 0;">⚠️ টাইফয়েডের প্রাদুর্ভাব:</h4>
+                <ul class="importance-list">
+                    <li>বাংলাদেশে টাইফয়েডের প্রাদুর্ভাব বিশ্বে অন্যতম</li>
+                    <li>২০২১ সালে প্রায় ৪.৭৮ লাখ মানুষ টাইফয়েডে আক্রান্ত</li>
+                    <li>৮,০০০ জনের মৃত্যু, যার ৬৮% শিশু</li>
+                    <li>টিকার মাধ্যমে টাইফয়েডের বিস্তার রোধ সম্ভব</li>
+                    <li>অর্থনৈতিক বোঝা কমাবে ও পরিবারের স্বাস্থ্য নিরাপত্তা নিশ্চিত করবে</li>
+                </ul>
+            </div>
+            <p style="margin-top: 20px;">এই ক্যাম্পেইনটি শুধুমাত্র স্বাস্থ্যগত দিক থেকে নয়, অর্থনৈতিক দিক থেকেও গুরুত্বপূর্ণ। টাইফয়েডের চিকিৎসা ব্যয় পরিবারের জন্য একটি বড় বোঝা, যা দেশের অর্থনীতিতেও প্রভাব ফেলে।</p>
+        </div>
+
+        <!-- Community Role -->
+        <div class="section">
+            <h3>শিক্ষা প্রতিষ্ঠান ও সম্প্রদায়ের ভূমিকা</h3>
+            <div class="community-grid">
+                <div class="community-card education-card">
+                    <h4>👥 শিক্ষা প্রতিষ্ঠান</h4>
+                    <p>শিক্ষা প্রতিষ্ঠানগুলো এই ক্যাম্পেইনের সফল বাস্তবায়নে গুরুত্বপূর্ণ ভূমিকা পালন করবে। শিক্ষক ও শিক্ষিকারা শিক্ষার্থীদের টিকা গ্রহণে উৎসাহিত করবেন এবং অভিভাবকদের সচেতন করবেন।</p>
+                </div>
+                <div class="community-card local-card">
+                    <h4>📍 স্থানীয় সম্প্রদায়</h4>
+                    <p>স্থানীয় কমিউনিটি ও স্বাস্থ্যকর্মীরা ক্যাম্পেইনের প্রচারে অংশগ্রহণ করবেন। তারা স্থানীয় পর্যায়ে সচেতনতা বৃদ্ধি করে ক্যাম্পেইনের সাফল্য নিশ্চিত করবেন।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="hero" style="background: linear-gradient(to right, #16a34a, #059669);">
+            <h2>আপনার শিশুকে সুরক্ষিত রাখুন</h2>
+            <p>টাইফয়েড টিকাদান ক্যাম্পেইন – ২০২৫ বাংলাদেশের শিশুদের জন্য একটি নতুন আশার সূচনা।</p>
+            <div style="background: white; color: #065f46; padding: 20px; border-radius: 8px; display: inline-block;">
+                <h3 style="margin: 0 0 10px 0; color: #065f46;">নিবন্ধন করুন</h3>
+                <p style="margin: 0 0 10px 0;">শিশুদের নিবন্ধন করতে vaxepi.gov.bd ওয়েবসাইটে ভিজিট করুন</p>
+                <a href="https://vaxepi.gov.bd" class="register-btn" style="background: #16a34a;">এখনই নিবন্ধন করুন</a>
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="section">
+            <h3>যোগাযোগের তথ্য</h3>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h4>📞 হেল্পলাইন</h4>
+                    <p>৩৩৩</p>
+                </div>
+                <div class="contact-item">
+                    <h4>✉️ ইমেইল</h4>
+                    <p>info@vaxepi.gov.bd</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <h3>টাইফয়েড টিকাদান ক্যাম্পেইন – ২০২৫</h3>
+            <p>বাংলাদেশ সরকার | স্বাস্থ্য মন্ত্রণালয়</p>
+            <p>© ২০২৫ সর্বস্বত্ব সংরক্ষিত</p>
+        </div>
+    </div>
+</body>
+</html>
